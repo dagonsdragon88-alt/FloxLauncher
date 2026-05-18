@@ -1,0 +1,46 @@
+[
+    {
+        "merged": "com.floxlauncher.app-mergeDebugResources-50:/layout/item_recent_session.xml",
+        "source": "com.floxlauncher.app-main-53:/layout/item_recent_session.xml"
+    },
+    {
+        "merged": "com.floxlauncher.app-mergeDebugResources-50:/layout/item_mod_card.xml",
+        "source": "com.floxlauncher.app-main-53:/layout/item_mod_card.xml"
+    },
+    {
+        "merged": "com.floxlauncher.app-mergeDebugResources-50:/layout/fragment_mods.xml",
+        "source": "com.floxlauncher.app-main-53:/layout/fragment_mods.xml"
+    },
+    {
+        "merged": "com.floxlauncher.app-mergeDebugResources-50:/layout/fragment_accounts.xml",
+        "source": "com.floxlauncher.app-main-53:/layout/fragment_accounts.xml"
+    },
+    {
+        "merged": "com.floxlauncher.app-mergeDebugResources-50:/layout/fragment_home.xml",
+        "source": "com.floxlauncher.app-main-53:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "com.floxlauncher.app-mergeDebugResources-50:/layout/activity_main.xml",
+        "source": "com.floxlauncher.app-main-53:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.floxlauncher.app-mergeDebugResources-50:/layout/fragment_joystick_config.xml",
+        "source": "com.floxlauncher.app-main-53:/layout/fragment_joystick_config.xml"
+    },
+    {
+        "merged": "com.floxlauncher.app-mergeDebugResources-50:/layout/fragment_skins.xml",
+        "source": "com.floxlauncher.app-main-53:/layout/fragment_skins.xml"
+    },
+    {
+        "merged": "com.floxlauncher.app-mergeDebugResources-50:/layout/item_saved_skin.xml",
+        "source": "com.floxlauncher.app-main-53:/layout/item_saved_skin.xml"
+    },
+    {
+        "merged": "com.floxlauncher.app-mergeDebugResources-50:/layout/item_account_card.xml",
+        "source": "com.floxlauncher.app-main-53:/layout/item_account_card.xml"
+    },
+    {
+        "merged": "com.floxlauncher.app-mergeDebugResources-50:/layout/fragment_settings.xml",
+        "source": "com.floxlauncher.app-main-53:/layout/fragment_settings.xml"
+    }
+]

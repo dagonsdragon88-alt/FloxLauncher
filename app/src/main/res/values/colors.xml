@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ── Backgrounds ── -->
+    <color name="bg_primary">#FF121212</color>
+    <color name="bg_surface">#FF1C1C1C</color>
+    <color name="bg_surface_elevated">#FF242424</color>
+    <color name="bg_surface_variant">#FF2A2A2A</color>
+    <color name="bg_overlay">#CC000000</color>
+
+    <!-- ── Accent ── -->
+    <color name="accent_primary">#FF00E676</color>
+    <color name="accent_primary_variant">#FF00C853</color>
+    <color name="accent_primary_disabled">#4D00E676</color>
+    <color name="accent_primary_12">#1F00E676</color>
+    <color name="accent_primary_20">#3300E676</color>
+
+    <!-- ── Text ── -->
+    <color name="text_primary">#FFFFFFFF</color>
+    <color name="text_secondary">#B3FFFFFF</color>
+    <color name="text_tertiary">#80FFFFFF</color>
+    <color name="text_disabled">#4DFFFFFF</color>
+    <color name="text_on_accent">#FF121212</color>
+
+    <!-- ── Status ── -->
+    <color name="status_error">#FFCF6679</color>
+    <color name="status_warning">#FFFFAB40</color>
+    <color name="status_info">#FF448AFF</color>
+    <color name="status_success">#FF00E676</color>
+
+    <!-- ── Borders & Dividers ── -->
+    <color name="border_subtle">#1AFFFFFF</color>
+    <color name="border_active">#FF00E676</color>
+    <color name="divider">#14FFFFFF</color>
+
+    <!-- ── Ripple ── -->
+    <color name="ripple_light">#1AFFFFFF</color>
+    <color name="ripple_accent">#1A00E676</color>
+
+    <!-- ── Misc ── -->
+    <color name="transparent">#00000000</color>
+    <color name="joystick_base">#33FFFFFF</color>
+    <color name="joystick_knob">#6600E676</color>
+    <color name="chip_selected">#3300E676</color>
+    <color name="chip_unselected">#1AFFFFFF</color>
+    <color name="toggle_track_off">#33FFFFFF</color>
+    <color name="toggle_track_on">#6600E676</color>
+    <color name="toggle_thumb_off">#FFBDBDBD</color>
+</resources>

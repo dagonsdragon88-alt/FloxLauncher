@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Spacing -->
+    <dimen name="spacing_xs">4dp</dimen>
+    <dimen name="spacing_sm">8dp</dimen>
+    <dimen name="spacing_md">16dp</dimen>
+    <dimen name="spacing_lg">24dp</dimen>
+    <dimen name="spacing_xl">32dp</dimen>
+    <dimen name="spacing_xxl">48dp</dimen>
+
+    <!-- Corner Radii -->
+    <dimen name="radius_sm">8dp</dimen>
+    <dimen name="radius_md">14dp</dimen>
+    <dimen name="radius_lg">20dp</dimen>
+    <dimen name="radius_xl">28dp</dimen>
+    <dimen name="radius_pill">50dp</dimen>
+
+    <!-- Component Sizes -->
+    <dimen name="btn_height_primary">52dp</dimen>
+    <dimen name="btn_height_play">60dp</dimen>
+    <dimen name="btn_height_small">36dp</dimen>
+    <dimen name="card_padding">16dp</dimen>
+    <dimen name="icon_size_sm">20dp</dimen>
+    <dimen name="icon_size_md">24dp</dimen>
+    <dimen name="icon_size_lg">48dp</dimen>
+    <dimen name="avatar_size">48dp</dimen>
+    <dimen name="avatar_size_lg">72dp</dimen>
+    <dimen name="tab_height">48dp</dimen>
+    <dimen name="bottom_nav_height">64dp</dimen>
+
+    <!-- Joystick -->
+    <dimen name="joystick_base_size">160dp</dimen>
+    <dimen name="joystick_knob_size">56dp</dimen>
+
+    <!-- Skin Preview -->
+    <dimen name="skin_preview_height">240dp</dimen>
+    <dimen name="skin_preview_width">140dp</dimen>
+</resources>

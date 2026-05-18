@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.floxlauncher.app-mergeDebugResources-49:/values-port/values-port.xml",
+            "map": [
+                {
+                    "source": "/home/codespace/.gradle/caches/8.13/transforms/a398bc82b0a1ce55bea8f18aecafe2fb/transformed/appcompat-1.7.0/res/values-port/values-port.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "55",
+                        "endOffsets": "106"
+                    }
+                }
+            ]
+        }
+    ]
+}

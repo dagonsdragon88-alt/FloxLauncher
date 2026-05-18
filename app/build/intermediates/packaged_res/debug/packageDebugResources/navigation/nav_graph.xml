@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/nav_home">
+
+    <fragment
+        android:id="@+id/nav_home"
+        android:name="com.floxlauncher.ui.home.HomeFragment"
+        android:label="@string/nav_home"
+        tools:layout="@layout/fragment_home" />
+
+    <fragment
+        android:id="@+id/nav_accounts"
+        android:name="com.floxlauncher.ui.accounts.AccountsFragment"
+        android:label="@string/nav_accounts"
+        tools:layout="@layout/fragment_accounts" />
+
+    <fragment
+        android:id="@+id/nav_skins"
+        android:name="com.floxlauncher.ui.skins.SkinsFragment"
+        android:label="@string/nav_skins"
+        tools:layout="@layout/fragment_skins" />
+
+    <fragment
+        android:id="@+id/nav_mods"
+        android:name="com.floxlauncher.ui.mods.ModsFragment"
+        android:label="@string/nav_mods"
+        tools:layout="@layout/fragment_mods">
+        <action
+            android:id="@+id/action_mods_to_joystick"
+            app:destination="@id/nav_joystick_config" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_joystick_config"
+        android:name="com.floxlauncher.ui.joystick.JoystickConfigFragment"
+        android:label="@string/joystick_config"
+        tools:layout="@layout/fragment_joystick_config" />
+
+    <fragment
+        android:id="@+id/nav_settings"
+        android:name="com.floxlauncher.ui.settings.SettingsFragment"
+        android:label="@string/nav_settings"
+        tools:layout="@layout/fragment_settings" />
+
+</navigation>

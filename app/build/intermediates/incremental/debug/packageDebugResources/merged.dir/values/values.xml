@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent_primary">#FF00E676</color>
+    <color name="accent_primary_12">#1F00E676</color>
+    <color name="accent_primary_20">#3300E676</color>
+    <color name="accent_primary_disabled">#4D00E676</color>
+    <color name="accent_primary_variant">#FF00C853</color>
+    <color name="bg_overlay">#CC000000</color>
+    <color name="bg_primary">#FF121212</color>
+    <color name="bg_surface">#FF1C1C1C</color>
+    <color name="bg_surface_elevated">#FF242424</color>
+    <color name="bg_surface_variant">#FF2A2A2A</color>
+    <color name="border_active">#FF00E676</color>
+    <color name="border_subtle">#1AFFFFFF</color>
+    <color name="chip_selected">#3300E676</color>
+    <color name="chip_unselected">#1AFFFFFF</color>
+    <color name="divider">#14FFFFFF</color>
+    <color name="joystick_base">#33FFFFFF</color>
+    <color name="joystick_knob">#6600E676</color>
+    <color name="ripple_accent">#1A00E676</color>
+    <color name="ripple_light">#1AFFFFFF</color>
+    <color name="status_error">#FFCF6679</color>
+    <color name="status_info">#FF448AFF</color>
+    <color name="status_success">#FF00E676</color>
+    <color name="status_warning">#FFFFAB40</color>
+    <color name="text_disabled">#4DFFFFFF</color>
+    <color name="text_on_accent">#FF121212</color>
+    <color name="text_primary">#FFFFFFFF</color>
+    <color name="text_secondary">#B3FFFFFF</color>
+    <color name="text_tertiary">#80FFFFFF</color>
+    <color name="toggle_thumb_off">#FFBDBDBD</color>
+    <color name="toggle_track_off">#33FFFFFF</color>
+    <color name="toggle_track_on">#6600E676</color>
+    <color name="transparent">#00000000</color>
+    <dimen name="avatar_size">48dp</dimen>
+    <dimen name="avatar_size_lg">72dp</dimen>
+    <dimen name="bottom_nav_height">64dp</dimen>
+    <dimen name="btn_height_play">60dp</dimen>
+    <dimen name="btn_height_primary">52dp</dimen>
+    <dimen name="btn_height_small">36dp</dimen>
+    <dimen name="card_padding">16dp</dimen>
+    <dimen name="icon_size_lg">48dp</dimen>
+    <dimen name="icon_size_md">24dp</dimen>
+    <dimen name="icon_size_sm">20dp</dimen>
+    <dimen name="joystick_base_size">160dp</dimen>
+    <dimen name="joystick_knob_size">56dp</dimen>
+    <dimen name="radius_lg">20dp</dimen>
+    <dimen name="radius_md">14dp</dimen>
+    <dimen name="radius_pill">50dp</dimen>
+    <dimen name="radius_sm">8dp</dimen>
+    <dimen name="radius_xl">28dp</dimen>
+    <dimen name="skin_preview_height">240dp</dimen>
+    <dimen name="skin_preview_width">140dp</dimen>
+    <dimen name="spacing_lg">24dp</dimen>
+    <dimen name="spacing_md">16dp</dimen>
+    <dimen name="spacing_sm">8dp</dimen>
+    <dimen name="spacing_xl">32dp</dimen>
+    <dimen name="spacing_xs">4dp</dimen>
+    <dimen name="spacing_xxl">48dp</dimen>
+    <dimen name="tab_height">48dp</dimen>
+    <string name="account_management">Accounts</string>
+    <string name="account_type_local">Local</string>
+    <string name="account_type_microsoft">Microsoft</string>
+    <string name="active_account_label">Active</string>
+    <string name="add_local_account">Add Local Account</string>
+    <string name="app_name">FloxLauncher</string>
+    <string name="cape_toggle_label">Enable Cape</string>
+    <string name="change_skin">Change Skin</string>
+    <string name="close_on_launch">Close launcher on game start</string>
+    <string name="downloads_label">%1$s downloads</string>
+    <string name="equip_cape">Equip Cape</string>
+    <string name="filter_loader">Modloader</string>
+    <string name="filter_sort">Sort</string>
+    <string name="filter_version">Version</string>
+    <string name="game_directory">Game Directory</string>
+    <string name="install_mod">Install</string>
+    <string name="installed">Installed</string>
+    <string name="java_path">Java Executable Path</string>
+    <string name="joystick_config">Joystick Config</string>
+    <string name="joystick_keybinds">Key Bindings</string>
+    <string name="joystick_opacity">Opacity</string>
+    <string name="joystick_preview">Preview</string>
+    <string name="joystick_scale">Scale / Size</string>
+    <string name="keep_launcher_open">Keep launcher open</string>
+    <string name="keybind_backward">Backward</string>
+    <string name="keybind_current">Current: %1$s</string>
+    <string name="keybind_forward">Forward</string>
+    <string name="keybind_left">Left</string>
+    <string name="keybind_right">Right</string>
+    <string name="launcher_theme">Theme</string>
+    <string name="mod_browser">Mod Browser</string>
+    <string name="modloader_label">%1$s</string>
+    <string name="nav_accounts">Accounts</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_mods">Mods</string>
+    <string name="nav_settings">Settings</string>
+    <string name="nav_skins">Skins</string>
+    <string name="no_cape_equipped">No cape equipped</string>
+    <string name="offline_mode">Offline</string>
+    <string name="online_mode">Online</string>
+    <string name="performance_mode">Performance Mode</string>
+    <string name="play">PLAY</string>
+    <string name="ram_allocation">RAM Allocation</string>
+    <string name="ram_value">%1$d MB</string>
+    <string name="ready_to_play">Ready to launch?</string>
+    <string name="renderer">Renderer</string>
+    <string name="renderer_holy">Holy Render</string>
+    <string name="renderer_opengl">OpenGL</string>
+    <string name="renderer_zink">Zink</string>
+    <string name="reset_keybinds">Reset Defaults</string>
+    <string name="save_config">Save</string>
+    <string name="search_mods">Search mods…</string>
+    <string name="select_cape">Select Cape</string>
+    <string name="settings">Settings</string>
+    <string name="settings_game">Game Execution</string>
+    <string name="settings_java">Java Settings</string>
+    <string name="settings_launcher">Launcher Settings</string>
+    <string name="show_snapshots">Show snapshots</string>
+    <string name="sign_in_microsoft">Sign in with Microsoft</string>
+    <string name="skin_from_url">From URL</string>
+    <string name="skin_management">Skin &amp; Cape</string>
+    <string name="skin_preview_title">Your Skin</string>
+    <string name="source_curseforge">CurseForge</string>
+    <string name="source_modrinth">Modrinth</string>
+    <string name="upload_skin">Upload .png</string>
+    <string name="version_label">Minecraft %1$s</string>
+    <string name="welcome_back">Welcome back,</string>
+    <style name="ShapeAppearance.Flox.Pill" parent="">
+        <item name="cornerSize">50%</item>
+    </style>
+    <style name="TextAppearance.Flox.Body" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+    <style name="TextAppearance.Flox.Caption" parent="TextAppearance.Material3.BodySmall">
+        <item name="android:textColor">@color/text_tertiary</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textSize">12sp</item>
+    </style>
+    <style name="TextAppearance.Flox.Headline" parent="TextAppearance.Material3.HeadlineMedium">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textSize">24sp</item>
+    </style>
+    <style name="TextAppearance.Flox.Title" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+    <style name="Theme.FloxLauncher" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/accent_primary</item>
+        <item name="colorPrimaryVariant">@color/accent_primary_variant</item>
+        <item name="colorOnPrimary">@color/text_on_accent</item>
+        <item name="colorSecondary">@color/accent_primary</item>
+        <item name="colorOnSecondary">@color/text_on_accent</item>
+        <item name="colorSurface">@color/bg_surface</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorSurfaceVariant">@color/bg_surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/text_secondary</item>
+        <item name="android:colorBackground">@color/bg_primary</item>
+        <item name="colorOnBackground">@color/text_primary</item>
+        <item name="colorError">@color/status_error</item>
+        <item name="colorOnError">@color/text_primary</item>
+        <item name="android:statusBarColor">@color/bg_primary</item>
+        <item name="android:navigationBarColor">@color/bg_primary</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+    <style name="Theme.FloxLauncher.Splash" parent="Theme.FloxLauncher">
+        <item name="android:windowBackground">@color/bg_primary</item>
+    </style>
+    <style name="Widget.Flox.BottomNav" parent="Widget.Material3.BottomNavigationView">
+        <item name="backgroundTint">@color/bg_surface</item>
+        <item name="itemIconTint">@color/bnav_item_color</item>
+        <item name="itemTextColor">@color/bnav_item_color</item>
+        <item name="itemActiveIndicatorStyle">@style/Widget.Flox.BottomNav.ActiveIndicator</item>
+        <item name="labelVisibilityMode">labeled</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+    <style name="Widget.Flox.BottomNav.ActiveIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">@color/accent_primary_12</item>
+        <item name="shapeAppearance">@style/ShapeAppearance.Flox.Pill</item>
+    </style>
+    <style name="Widget.Flox.Button.Ghost" parent="Widget.Material3.Button.TextButton">
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="rippleColor">@color/ripple_light</item>
+    </style>
+    <style name="Widget.Flox.Button.Outlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="strokeColor">@color/border_subtle</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="cornerRadius">14dp</item>
+        <item name="rippleColor">@color/ripple_accent</item>
+        <item name="android:stateListAnimator">@null</item>
+        <item name="android:elevation">0dp</item>
+        <item name="iconTint">@color/accent_primary</item>
+    </style>
+    <style name="Widget.Flox.Button.Play" parent="Widget.Flox.Button.Primary">
+        <item name="android:textSize">20sp</item>
+        <item name="android:fontFamily">sans-serif-bold</item>
+        <item name="android:letterSpacing">0.08</item>
+        <item name="android:paddingTop">18dp</item>
+        <item name="android:paddingBottom">18dp</item>
+        <item name="cornerRadius">16dp</item>
+    </style>
+    <style name="Widget.Flox.Button.Primary" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@color/accent_primary</item>
+        <item name="android:textColor">@color/text_on_accent</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="cornerRadius">14dp</item>
+        <item name="android:stateListAnimator">@null</item>
+        <item name="android:elevation">0dp</item>
+        <item name="rippleColor">@color/ripple_light</item>
+    </style>
+    <style name="Widget.Flox.Card" parent="Widget.Material3.CardView.Filled">
+        <item name="cardBackgroundColor">@color/bg_surface</item>
+        <item name="cardCornerRadius">14dp</item>
+        <item name="cardElevation">0dp</item>
+        <item name="strokeColor">@color/border_subtle</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="rippleColor">@color/ripple_light</item>
+    </style>
+    <style name="Widget.Flox.Card.Active" parent="Widget.Flox.Card">
+        <item name="strokeColor">@color/border_active</item>
+        <item name="strokeWidth">1.5dp</item>
+    </style>
+    <style name="Widget.Flox.Card.Elevated" parent="Widget.Flox.Card">
+        <item name="cardBackgroundColor">@color/bg_surface_elevated</item>
+    </style>
+    <style name="Widget.Flox.Chip" parent="Widget.Material3.Chip.Filter">
+        <item name="chipBackgroundColor">@color/chip_unselected</item>
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:textSize">12sp</item>
+        <item name="chipCornerRadius">20dp</item>
+        <item name="chipMinHeight">32dp</item>
+        <item name="chipStrokeWidth">0dp</item>
+        <item name="chipStrokeColor">@color/border_subtle</item>
+        <item name="checkedIconVisible">false</item>
+        <item name="rippleColor">@color/ripple_accent</item>
+    </style>
+    <style name="Widget.Flox.Slider" parent="Widget.Material3.Slider">
+        <item name="trackColorActive">@color/accent_primary</item>
+        <item name="trackColorInactive">@color/border_subtle</item>
+        <item name="thumbColor">@color/accent_primary</item>
+        <item name="haloColor">@color/accent_primary_20</item>
+        <item name="tickColor">@color/transparent</item>
+    </style>
+    <style name="Widget.Flox.TextInput" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxBackgroundColor">@color/bg_surface</item>
+        <item name="boxStrokeColor">@color/border_subtle</item>
+        <item name="boxCornerRadiusTopStart">14dp</item>
+        <item name="boxCornerRadiusTopEnd">14dp</item>
+        <item name="boxCornerRadiusBottomStart">14dp</item>
+        <item name="boxCornerRadiusBottomEnd">14dp</item>
+        <item name="hintTextColor">@color/accent_primary</item>
+        <item name="android:textColorHint">@color/text_tertiary</item>
+    </style>
+</resources>

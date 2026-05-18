@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/card_mod"
+    style="@style/Widget.Flox.Card"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="@dimen/spacing_xs"
+    android:clickable="true"
+    android:focusable="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/spacing_sm">
+
+        <!-- Mod icon -->
+        <ImageView
+            android:id="@+id/iv_mod_icon"
+            android:layout_width="match_parent"
+            android:layout_height="72dp"
+            android:contentDescription="Mod icon"
+            android:scaleType="centerCrop"
+            android:src="@drawable/bg_surface_elevated"
+            app:shapeAppearanceOverlay="@style/ShapeAppearance.Flox.Pill" />
+
+        <!-- Mod info -->
+        <TextView
+            android:id="@+id/tv_mod_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_sm"
+            android:ellipsize="end"
+            android:fontFamily="sans-serif-medium"
+            android:maxLines="2"
+            android:textColor="@color/text_primary"
+            android:textSize="13sp"
+            tools:text="Sodium" />
+
+        <TextView
+            android:id="@+id/tv_mod_author"
+            style="@style/TextAppearance.Flox.Caption"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:ellipsize="end"
+            android:maxLines="1"
+            tools:text="jellysquid3" />
+
+        <!-- Downloads + Install button row -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_sm"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/tv_mod_downloads"
+                style="@style/TextAppearance.Flox.Caption"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                tools:text="12.4M" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_install_mod"
+                style="@style/Widget.Flox.Button.Ghost"
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/btn_height_small"
+                android:minWidth="0dp"
+                android:paddingStart="@dimen/spacing_sm"
+                android:paddingEnd="@dimen/spacing_sm"
+                android:text="@string/install_mod"
+                android:textColor="@color/accent_primary"
+                android:textSize="12sp" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</com.google.android.material.card.MaterialCardView>

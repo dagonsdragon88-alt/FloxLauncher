@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/card_saved_skin"
+    style="@style/Widget.Flox.Card"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="@dimen/spacing_xs"
+    android:clickable="true"
+    android:focusable="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="@dimen/spacing_sm">
+
+        <!-- Skin thumbnail -->
+        <ImageView
+            android:id="@+id/iv_skin_thumb"
+            android:layout_width="match_parent"
+            android:layout_height="80dp"
+            android:contentDescription="Saved skin"
+            android:scaleType="centerCrop"
+            android:src="@drawable/bg_surface_elevated" />
+
+        <!-- Skin name -->
+        <TextView
+            android:id="@+id/tv_saved_skin_name"
+            style="@style/TextAppearance.Flox.Caption"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_xs"
+            android:ellipsize="end"
+            android:gravity="center"
+            android:maxLines="1"
+            tools:text="steve.png" />
+
+    </LinearLayout>
+
+</com.google.android.material.card.MaterialCardView>

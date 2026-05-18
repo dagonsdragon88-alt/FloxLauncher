@@ -1,0 +1,174 @@
+[
+    {
+        "merged": "com.floxlauncher.app-debug-51:/layout_item_account_card.xml.flat",
+        "source": "com.floxlauncher.app-main-53:/layout/item_account_card.xml"
+    },
+    {
+        "merged": "com.floxlauncher.app-debug-51:/layout_fragment_mods.xml.flat",
+        "source": "com.floxlauncher.app-main-53:/layout/fragment_mods.xml"
+    },
+    {
+        "merged": "com.floxlauncher.app-debug-51:/drawable_ic_home.xml.flat",
+        "source": "com.floxlauncher.app-main-53:/drawable/ic_home.xml"
+    },
+    {
+        "merged": "com.floxlauncher.app-debug-51:/navigation_nav_graph.xml.flat",
+        "source": "com.floxlauncher.app-main-53:/navigation/nav_graph.xml"
+    },
+    {
+        "merged": "com.floxlauncher.app-debug-51:/drawable_ic_mods.xml.flat",
+        "source": "com.floxlauncher.app-main-53:/drawable/ic_mods.xml"
+    },
+    {
+        "merged": "com.floxlauncher.app-debug-51:/drawable_ic_keyboard.xml.flat",
+        "source": "com.floxlauncher.app-main-53:/drawable/ic_keyboard.xml"
+    },
+    {
+        "merged": "com.floxlauncher.app-debug-51:/drawable_bg_divider.xml.flat",
+        "source": "com.floxlauncher.app-main-53:/drawable/bg_divider.xml"
+    },
+    {
+        "merged": "com.floxlauncher.app-debug-51:/layout_fragment_accounts.xml.flat",
+        "source": "com.floxlauncher.app-main-53:/layout/fragment_accounts.xml"
+    },
+    {
+        "merged": "com.floxlauncher.app-debug-51:/drawable_ic_search.xml.flat",
+        "source": "com.floxlauncher.app-main-53:/drawable/ic_search.xml"
+    },
+    {
+        "merged": "com.floxlauncher.app-debug-51:/drawable_ic_expand_more.xml.flat",
+        "source": "com.floxlauncher.app-main-53:/drawable/ic_expand_more.xml"
+    },
+    {
+        "merged": "com.floxlauncher.app-debug-51:/menu_bottom_nav_menu.xml.flat",
+        "source": "com.floxlauncher.app-main-53:/menu/bottom_nav_menu.xml"
+    },
+    {
+        "merged": "com.floxlauncher.app-debug-51:/layout_activity_main.xml.flat",
+        "source": "com.floxlauncher.app-main-53:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.floxlauncher.app-debug-51:/drawable_bg_surface_card.xml.flat",
+        "source": "com.floxlauncher.app-main-53:/drawable/bg_surface_card.xml"
+    },
+    {
+        "merged": "com.floxlauncher.app-debug-51:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.floxlauncher.app-main-53:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.floxlauncher.app-debug-51:/drawable_ic_joystick.xml.flat",
+        "source": "com.floxlauncher.app-main-53:/drawable/ic_joystick.xml"
+    },
+    {
+        "merged": "com.floxlauncher.app-debug-51:/drawable_bg_joystick_base.xml.flat",
+        "source": "com.floxlauncher.app-main-53:/drawable/bg_joystick_base.xml"
+    },
+    {
+        "merged": "com.floxlauncher.app-debug-51:/layout_item_mod_card.xml.flat",
+        "source": "com.floxlauncher.app-main-53:/layout/item_mod_card.xml"
+    },
+    {
+        "merged": "com.floxlauncher.app-debug-51:/drawable_ic_add_account.xml.flat",
+        "source": "com.floxlauncher.app-main-53:/drawable/ic_add_account.xml"
+    },
+    {
+        "merged": "com.floxlauncher.app-debug-51:/drawable_bg_chip_selected.xml.flat",
+        "source": "com.floxlauncher.app-main-53:/drawable/bg_chip_selected.xml"
+    },
+    {
+        "merged": "com.floxlauncher.app-debug-51:/drawable_ic_upload.xml.flat",
+        "source": "com.floxlauncher.app-main-53:/drawable/ic_upload.xml"
+    },
+    {
+        "merged": "com.floxlauncher.app-debug-51:/layout_item_saved_skin.xml.flat",
+        "source": "com.floxlauncher.app-main-53:/layout/item_saved_skin.xml"
+    },
+    {
+        "merged": "com.floxlauncher.app-debug-51:/drawable_ic_accounts.xml.flat",
+        "source": "com.floxlauncher.app-main-53:/drawable/ic_accounts.xml"
+    },
+    {
+        "merged": "com.floxlauncher.app-debug-51:/drawable_bg_play_button.xml.flat",
+        "source": "com.floxlauncher.app-main-53:/drawable/bg_play_button.xml"
+    },
+    {
+        "merged": "com.floxlauncher.app-debug-51:/drawable_ic_skins.xml.flat",
+        "source": "com.floxlauncher.app-main-53:/drawable/ic_skins.xml"
+    },
+    {
+        "merged": "com.floxlauncher.app-debug-51:/drawable_bg_surface_elevated.xml.flat",
+        "source": "com.floxlauncher.app-main-53:/drawable/bg_surface_elevated.xml"
+    },
+    {
+        "merged": "com.floxlauncher.app-debug-51:/drawable_ic_chevron_right.xml.flat",
+        "source": "com.floxlauncher.app-main-53:/drawable/ic_chevron_right.xml"
+    },
+    {
+        "merged": "com.floxlauncher.app-debug-51:/layout_fragment_settings.xml.flat",
+        "source": "com.floxlauncher.app-main-53:/layout/fragment_settings.xml"
+    },
+    {
+        "merged": "com.floxlauncher.app-debug-51:/drawable_bg_input_field.xml.flat",
+        "source": "com.floxlauncher.app-main-53:/drawable/bg_input_field.xml"
+    },
+    {
+        "merged": "com.floxlauncher.app-debug-51:/drawable_ic_link.xml.flat",
+        "source": "com.floxlauncher.app-main-53:/drawable/ic_link.xml"
+    },
+    {
+        "merged": "com.floxlauncher.app-debug-51:/drawable_bg_button_outlined.xml.flat",
+        "source": "com.floxlauncher.app-main-53:/drawable/bg_button_outlined.xml"
+    },
+    {
+        "merged": "com.floxlauncher.app-debug-51:/color_bnav_item_color.xml.flat",
+        "source": "com.floxlauncher.app-main-53:/color/bnav_item_color.xml"
+    },
+    {
+        "merged": "com.floxlauncher.app-debug-51:/layout_fragment_joystick_config.xml.flat",
+        "source": "com.floxlauncher.app-main-53:/layout/fragment_joystick_config.xml"
+    },
+    {
+        "merged": "com.floxlauncher.app-debug-51:/drawable_ic_microsoft.xml.flat",
+        "source": "com.floxlauncher.app-main-53:/drawable/ic_microsoft.xml"
+    },
+    {
+        "merged": "com.floxlauncher.app-debug-51:/drawable_bg_joystick_knob.xml.flat",
+        "source": "com.floxlauncher.app-main-53:/drawable/bg_joystick_knob.xml"
+    },
+    {
+        "merged": "com.floxlauncher.app-debug-51:/drawable_ic_check.xml.flat",
+        "source": "com.floxlauncher.app-main-53:/drawable/ic_check.xml"
+    },
+    {
+        "merged": "com.floxlauncher.app-debug-51:/layout_fragment_skins.xml.flat",
+        "source": "com.floxlauncher.app-main-53:/layout/fragment_skins.xml"
+    },
+    {
+        "merged": "com.floxlauncher.app-debug-51:/layout_fragment_home.xml.flat",
+        "source": "com.floxlauncher.app-main-53:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "com.floxlauncher.app-debug-51:/drawable_bg_skin_preview_container.xml.flat",
+        "source": "com.floxlauncher.app-main-53:/drawable/bg_skin_preview_container.xml"
+    },
+    {
+        "merged": "com.floxlauncher.app-debug-51:/drawable_bg_surface_card_active.xml.flat",
+        "source": "com.floxlauncher.app-main-53:/drawable/bg_surface_card_active.xml"
+    },
+    {
+        "merged": "com.floxlauncher.app-debug-51:/layout_item_recent_session.xml.flat",
+        "source": "com.floxlauncher.app-main-53:/layout/item_recent_session.xml"
+    },
+    {
+        "merged": "com.floxlauncher.app-debug-51:/drawable_bg_chip_unselected.xml.flat",
+        "source": "com.floxlauncher.app-main-53:/drawable/bg_chip_unselected.xml"
+    },
+    {
+        "merged": "com.floxlauncher.app-debug-51:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.floxlauncher.app-main-53:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.floxlauncher.app-debug-51:/drawable_ic_settings.xml.flat",
+        "source": "com.floxlauncher.app-main-53:/drawable/ic_settings.xml"
+    }
+]

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/card_recent_session"
+    style="@style/Widget.Flox.Card"
+    android:layout_width="160dp"
+    android:layout_height="wrap_content"
+    android:layout_marginEnd="@dimen/spacing_sm"
+    android:clickable="true"
+    android:focusable="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/spacing_sm">
+
+        <!-- Session thumbnail / server icon -->
+        <ImageView
+            android:id="@+id/iv_session_icon"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:contentDescription="Session"
+            android:scaleType="centerCrop"
+            android:src="@drawable/bg_surface_elevated" />
+
+        <TextView
+            android:id="@+id/tv_session_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_sm"
+            android:ellipsize="end"
+            android:fontFamily="sans-serif-medium"
+            android:maxLines="1"
+            android:textColor="@color/text_primary"
+            android:textSize="13sp"
+            tools:text="Singleplayer" />
+
+        <TextView
+            android:id="@+id/tv_session_detail"
+            style="@style/TextAppearance.Flox.Caption"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:ellipsize="end"
+            android:maxLines="1"
+            tools:text="1.21.1 · Fabric" />
+
+    </LinearLayout>
+
+</com.google.android.material.card.MaterialCardView>

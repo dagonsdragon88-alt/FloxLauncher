@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ═══════════════════════════════════════════
+         BUTTONS
+         ═══════════════════════════════════════════ -->
+
+    <!-- Primary filled button (Play, Sign In) -->
+    <style name="Widget.Flox.Button.Primary" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@color/accent_primary</item>
+        <item name="android:textColor">@color/text_on_accent</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="cornerRadius">14dp</item>
+        <item name="android:stateListAnimator">@null</item>
+        <item name="android:elevation">0dp</item>
+        <item name="rippleColor">@color/ripple_light</item>
+    </style>
+
+    <!-- Large play button -->
+    <style name="Widget.Flox.Button.Play" parent="Widget.Flox.Button.Primary">
+        <item name="android:textSize">20sp</item>
+        <item name="android:fontFamily">sans-serif-bold</item>
+        <item name="android:letterSpacing">0.08</item>
+        <item name="android:paddingTop">18dp</item>
+        <item name="android:paddingBottom">18dp</item>
+        <item name="cornerRadius">16dp</item>
+    </style>
+
+    <!-- Outlined button (Change Skin, Equip Cape) -->
+    <style name="Widget.Flox.Button.Outlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="strokeColor">@color/border_subtle</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="cornerRadius">14dp</item>
+        <item name="rippleColor">@color/ripple_accent</item>
+        <item name="android:stateListAnimator">@null</item>
+        <item name="android:elevation">0dp</item>
+        <item name="iconTint">@color/accent_primary</item>
+    </style>
+
+    <!-- Ghost / text button -->
+    <style name="Widget.Flox.Button.Ghost" parent="Widget.Material3.Button.TextButton">
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="rippleColor">@color/ripple_light</item>
+    </style>
+
+    <!-- Small pill chip -->
+    <style name="Widget.Flox.Chip" parent="Widget.Material3.Chip.Filter">
+        <item name="chipBackgroundColor">@color/chip_unselected</item>
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:textSize">12sp</item>
+        <item name="chipCornerRadius">20dp</item>
+        <item name="chipMinHeight">32dp</item>
+        <item name="chipStrokeWidth">0dp</item>
+        <item name="chipStrokeColor">@color/border_subtle</item>
+        <item name="checkedIconVisible">false</item>
+        <item name="rippleColor">@color/ripple_accent</item>
+    </style>
+
+    <!-- ═══════════════════════════════════════════
+         CARDS & CONTAINERS
+         ═══════════════════════════════════════════ -->
+
+    <style name="Widget.Flox.Card" parent="Widget.Material3.CardView.Filled">
+        <item name="cardBackgroundColor">@color/bg_surface</item>
+        <item name="cardCornerRadius">14dp</item>
+        <item name="cardElevation">0dp</item>
+        <item name="strokeColor">@color/border_subtle</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="rippleColor">@color/ripple_light</item>
+    </style>
+
+    <style name="Widget.Flox.Card.Elevated" parent="Widget.Flox.Card">
+        <item name="cardBackgroundColor">@color/bg_surface_elevated</item>
+    </style>
+
+    <style name="Widget.Flox.Card.Active" parent="Widget.Flox.Card">
+        <item name="strokeColor">@color/border_active</item>
+        <item name="strokeWidth">1.5dp</item>
+    </style>
+
+    <!-- ═══════════════════════════════════════════
+         INPUT FIELDS
+         ═══════════════════════════════════════════ -->
+
+    <style name="Widget.Flox.TextInput" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxBackgroundColor">@color/bg_surface</item>
+        <item name="boxStrokeColor">@color/border_subtle</item>
+        <item name="boxCornerRadiusTopStart">14dp</item>
+        <item name="boxCornerRadiusTopEnd">14dp</item>
+        <item name="boxCornerRadiusBottomStart">14dp</item>
+        <item name="boxCornerRadiusBottomEnd">14dp</item>
+        <item name="hintTextColor">@color/accent_primary</item>
+        <item name="android:textColorHint">@color/text_tertiary</item>
+    </style>
+
+    <!-- ═══════════════════════════════════════════
+         SLIDERS
+         ═══════════════════════════════════════════ -->
+
+    <style name="Widget.Flox.Slider" parent="Widget.Material3.Slider">
+        <item name="trackColorActive">@color/accent_primary</item>
+        <item name="trackColorInactive">@color/border_subtle</item>
+        <item name="thumbColor">@color/accent_primary</item>
+        <item name="haloColor">@color/accent_primary_20</item>
+        <item name="tickColor">@color/transparent</item>
+    </style>
+
+    <!-- ═══════════════════════════════════════════
+         TYPOGRAPHY
+         ═══════════════════════════════════════════ -->
+
+    <style name="TextAppearance.Flox.Headline" parent="TextAppearance.Material3.HeadlineMedium">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textSize">24sp</item>
+    </style>
+
+    <style name="TextAppearance.Flox.Title" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+
+    <style name="TextAppearance.Flox.Body" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+
+    <style name="TextAppearance.Flox.Caption" parent="TextAppearance.Material3.BodySmall">
+        <item name="android:textColor">@color/text_tertiary</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textSize">12sp</item>
+    </style>
+
+    <!-- ═══════════════════════════════════════════
+         BOTTOM NAVIGATION
+         ═══════════════════════════════════════════ -->
+
+    <style name="Widget.Flox.BottomNav" parent="Widget.Material3.BottomNavigationView">
+        <item name="backgroundTint">@color/bg_surface</item>
+        <item name="itemIconTint">@color/bnav_item_color</item>
+        <item name="itemTextColor">@color/bnav_item_color</item>
+        <item name="itemActiveIndicatorStyle">@style/Widget.Flox.BottomNav.ActiveIndicator</item>
+        <item name="labelVisibilityMode">labeled</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+
+    <style name="Widget.Flox.BottomNav.ActiveIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">@color/accent_primary_12</item>
+        <item name="shapeAppearance">@style/ShapeAppearance.Flox.Pill</item>
+    </style>
+
+    <style name="ShapeAppearance.Flox.Pill" parent="">
+        <item name="cornerSize">50%</item>
+    </style>
+
+</resources>
